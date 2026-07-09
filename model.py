@@ -1,0 +1,28 @@
+from sqlalchemy import Column, Integer, String
+from database import Base
+
+class DocumentModel(Base):
+
+    __tablename__ = "documents"
+
+    id = Column(
+        Integer,
+        primary_key=True
+    )
+
+    title = Column(
+        String(255)
+    )
+
+    subject = Column(
+        String(255)
+    )
+
+    document_type = Column(
+        String(255)
+    )
+
+
+    file_url = Column(
+        String(255)
+    )
